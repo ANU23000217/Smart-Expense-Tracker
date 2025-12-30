@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anu’s Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="app-container">
+
+    <h1>Smart Expense Tracker</h1>
+
+    <!-- ADD EXPENSE -->
+    <div class="card">
+        <h2>Add Expense</h2>
+
+        <label>Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <label>Category</label>
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+            <option>Other</option>
+        </select>
+
+        <label>Description</label>
+        <input type="text" id="description" placeholder="What did you spend on?">
+
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <!-- FILTER -->
+    <div class="card">
+        <h2>Filter Expenses</h2>
+        <select id="filter" onchange="filterExpenses()">
+            <option value="All">All</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+            <option>Other</option>
+        </select>
+    </div>
+
+    <!-- EXPENSE LIST -->
+    <div class="card">
+        <h2>Expense List</h2>
+        <ul id="expenseList" class="expense-list"></ul>
+    </div>
+
+    <!-- TOTAL -->
+    <div class="total-card">
+        <h2>Total Expense</h2>
+        <p>₹ <span id="total">0</span></p>
+    </div>
+    <!-- CHART -->
+<div class="card">
+    <h2>Expense Breakdown</h2>
+    <canvas id="expenseChart"></canvas>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
